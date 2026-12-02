@@ -2,7 +2,7 @@
   "expo": {
     "name": "Empire of War",
     "slug": "Empire of War",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {

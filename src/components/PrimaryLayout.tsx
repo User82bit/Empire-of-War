@@ -22,10 +22,10 @@ export default function PrimaryLayout({
   footerContent,
 }: PrimaryLayoutProps) {
   return (
-    <View style={(styles.container, styles.main, mainStyle)}>
-      <View style={(styles.container, styles.header)}>{headerContent}</View>
-      <View style={(styles.container, styles.body)}>{bodyContent}</View>
-      <View style={(styles.container, styles.footer)}>
+    <View style={[styles.main, mainStyle]}>
+      <View style={[styles.header]}>{headerContent}</View>
+      <View style={[styles.body]}>{bodyContent}</View>
+      <View style={[styles.footer]}>
         {footerContent}
         <StatusBar style="auto" />
       </View>
@@ -34,36 +34,31 @@ export default function PrimaryLayout({
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
   main: {
+    backgroundColor: "#fff",
     flexDirection: "column",
     flex: 1,
-    width: "100vw",
-    height: "100vh",
+    width: "100dvw",
+    height: "100dvh",
   },
   header: {
     flexDirection: "row",
     padding: 10,
     alignItems: "center",
     justifyContent: "space-between",
-    width: "100vw",
-    height: "10vh",
+    width: "100dvw",
+    height: "10dvh",
     backgroundColor: "#dad7d21c",
   },
   body: {
     flexDirection: "row",
-    width: "100vw",
-    height: "80vh",
+    width: "100dvw",
+    height: "80dvh",
     gap: 2,
   },
   footer: {
-    width: "100vw",
-    height: "10vh",
+    width: "100dvw",
+    height: "10dvh",
     backgroundColor: "#dad7d21c",
     alignItems: "center",
   },
