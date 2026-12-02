@@ -1,8 +1,7 @@
 {
   "expo": {
-    "name": "EmpireofWar",
-    "slug": "EmpireofWar",
-    "version": "1.0.0",
+    "name": "Empire of War",
+    "slug": "Empire of War",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -10,6 +9,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.user82bit.empireofwar",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +20,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
