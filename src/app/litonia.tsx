@@ -1,1 +1,1 @@
-export { default } from "../pages/LitoniaPage";
+export { default } from "../continents/litonia/LitoniaPage";
