@@ -12,15 +12,15 @@ export function WorldUI() {
   const [isOpenFooterBar, setIsOpenFooterBar] = React.useState(false);
 
   return (
-    <View style={styles.container} onLayout={() => setIsReady(true)}>
+    <View style={stylesUI.container} onLayout={() => setIsReady(true)}>
       <PrimaryLayout
         headerContent={
           <>
             <Pressable
               onPress={() => setIsMenu(!isMenu)}
               style={({ pressed }) => [
-                styles.buttonExtra,
-                { left: "94%", top: 5 },
+                stylesUI.buttonExtra,
+                { right: 20, top: 5 },
                 { opacity: pressed ? 0.6 : 1 },
               ]}
             >
@@ -36,21 +36,21 @@ export function WorldUI() {
             </Pressable>
           </>
         }
-        bodyContent={<Text>Welcome to Litonia!</Text>}
+        bodyContent={<View></View>}
         footerContent={
           <>
             <Pressable
               onPress={() => setIsOpenFooterBar(!isOpenFooterBar)}
               style={({ pressed }) => [
-                styles.buttonExtra,
-                { left: 15, bottom: 5, position: "absolute", zIndex: 1 },
+                stylesUI.buttonExtra,
+                { left: 15, bottom: 5, zIndex: 1 },
                 { opacity: pressed ? 0.6 : 1 },
               ]}
             >
               <Text>Construcões</Text>
             </Pressable>
             {isOpenFooterBar && (
-              <View style={[styles.row, styles.footerBar]}>
+              <View style={[stylesUI.row, stylesUI.footerBar]}>
                 <Text>Exemplo</Text>
               </View>
             )}
@@ -59,7 +59,7 @@ export function WorldUI() {
         footerStyle={{ flex: 0.4 }}
       />
       {isMenu && (
-        <View style={styles.Overlay}>
+        <View style={stylesUI.Overlay}>
           <Animated.View
             entering={SlideInDown.duration(200)}
             exiting={SlideOutDown.duration(200)}
@@ -69,7 +69,7 @@ export function WorldUI() {
         </View>
       )}
       {!isReady && (
-        <View style={styles.loadingOverlay}>
+        <View style={stylesUI.loadingOverlay}>
           <LoadingScreen />
         </View>
       )}
@@ -77,7 +77,7 @@ export function WorldUI() {
   );
 }
 
-const styles = StyleSheet.create({
+const stylesUI = StyleSheet.create({
   container: {
     flex: 1,
   },
@@ -121,6 +121,7 @@ const styles = StyleSheet.create({
     padding: 10,
     borderRadius: 5,
     textAlign: "center",
+    position: "absolute",
   },
   footerBar: {
     backgroundColor: "#eebd52",
