@@ -1,6 +1,6 @@
 import React from "react";
-import { StyleSheet, Text, View, Pressable } from "react-native";
-import { WorldUI } from "../components/WorldLayout";
+import { StyleSheet, View } from "react-native";
+import { WorldUI } from "../../components/WorldLayout";
 
 export default function LitoniaWorld() {
   return (
