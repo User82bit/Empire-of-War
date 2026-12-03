@@ -20,7 +20,7 @@ export default function Chapter1Page() {
       <PrimaryLayout
         headerContent={
           <>
-            <Text style={styles.title}>Home</Text>
+            <Text style={styles.title}>Chapter 1</Text>
           </>
         }
         bodyContent={
