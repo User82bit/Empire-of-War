@@ -26,10 +26,23 @@ export default function Chapter1Page() {
         bodyContent={
           <>
             <View style={styles.mapContinent}>
-              <Image source={require("../../assets/favicon.png")}/>
+              <Image
+                source={require("../../assets/EoWMap.png")}
+                style={{
+                  width: 350,
+                  height: 350,
+                }}
+              />
             </View>
-            <View >
-              <Pressable onPress={() => initContinent(0)} style={styles.mapButton}>
+            <View>
+              <Pressable
+                onPress={() => initContinent(0)}
+                style={styles.mapButton}
+              >
+                <Image
+                  source={require("../../assets/PlaceIcon.png")}
+                  style={{ width: 50, height: 50 }}
+                />
                 <Text>Escolher Litonia</Text>
               </Pressable>
             </View>
@@ -83,7 +96,6 @@ const styles = StyleSheet.create({
   mapContinent: {
     flex: 1,
     position: "absolute",
-    zIndex: -1,
     top: 0,
     right: 0,
     bottom: 0,
