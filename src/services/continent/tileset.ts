@@ -1,0 +1,18 @@
+export const TILESET = [
+  require("../../../assets/texture/grass/grass_0.png"),
+  require("../../../assets/texture/grass/grass_1.png"),
+  require("../../../assets/texture/grass/grass_2.png"),
+  require("../../../assets/texture/grass/grass_1+2.png"),
+  require("../../../assets/texture/grass/grass_3.png"),
+  require("../../../assets/texture/grass/grass_3.png"),
+  require("../../../assets/texture/grass/grass_2+3.png"),
+  require("../../../assets/texture/grass/grass_2+3.png"),
+  require("../../../assets/texture/grass/grass_4.png"),
+  require("../../../assets/texture/grass/grass_4+1.png"),
+  require("../../../assets/texture/grass/grass_3+4.png"),
+  require("../../../assets/texture/grass/grass_3+4.png"),
+  require("../../../assets/texture/grass/grass_3+4.png"),
+  require("../../../assets/texture/grass/grass_4.png"),
+  require("../../../assets/texture/grass/grass_4.png"),
+  require("../../../assets/texture/grass/grass_4.png"),
+];

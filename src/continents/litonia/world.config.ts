@@ -1,1 +1,1 @@
-import { generateTerritory } from "../../systems/continent/ContinentGeneretion";
+import { generateTerritory } from "../../services/continent/ContinentGeneretion";

@@ -24,10 +24,14 @@ export default function PrimaryLayout({
   footerContent,
 }: PrimaryLayoutProps) {
   return (
-    <View style={[styles.main, mainStyle]}>
-      <View style={[styles.header]}>{headerContent}</View>
-      <View style={[styles.body]}>{bodyContent}</View>
-      <View style={[styles.footer, footerStyle]}>
+    <View pointerEvents="box-none" style={[styles.main, mainStyle]}>
+      <View pointerEvents="box-none" style={styles.header}>
+        {headerContent}
+      </View>
+      <View pointerEvents="box-none" style={styles.body}>
+        {bodyContent}
+      </View>
+      <View pointerEvents="box-none" style={[styles.footer, footerStyle]}>
         {footerContent}
         <StatusBar style="auto" />
       </View>
@@ -37,7 +41,6 @@ export default function PrimaryLayout({
 
 const styles = StyleSheet.create({
   main: {
-    backgroundColor: "#fff",
     flexDirection: "column",
     flex: 1,
   },
@@ -48,7 +51,6 @@ const styles = StyleSheet.create({
     padding: 10,
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#dad7d21c",
   },
   body: {
     flex: 1,
@@ -58,7 +60,6 @@ const styles = StyleSheet.create({
   },
   footer: {
     flex: 0.1,
-    backgroundColor: "#dad7d21c",
     alignItems: "center",
     minWidth: 100,
   },

@@ -12,8 +12,13 @@ export function WorldUI() {
   const [isOpenFooterBar, setIsOpenFooterBar] = React.useState(false);
 
   return (
-    <View style={stylesUI.container} onLayout={() => setIsReady(true)}>
+    <View
+      pointerEvents="box-none"
+      style={stylesUI.container}
+      onLayout={() => setIsReady(true)}
+    >
       <PrimaryLayout
+        mainStyle={{ backgroundColor: "transparent" }}
         headerContent={
           <>
             <Pressable
@@ -36,7 +41,7 @@ export function WorldUI() {
             </Pressable>
           </>
         }
-        bodyContent={<View></View>}
+        bodyContent={<View pointerEvents="none" />}
         footerContent={
           <>
             <Pressable
